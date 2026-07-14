@@ -1,0 +1,14 @@
+node_modules
+.next
+out
+dist
+coverage
+.env
+.env*.local
+*.log
+.DS_Store
+.vercel
+.next-swc
+work/
+work/npm
+work/.npm-cache
